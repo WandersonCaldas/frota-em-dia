@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b1f3a"/>
+  <circle cx="990" cy="110" r="260" fill="#18b67a" opacity="0.25"/>
+  <circle cx="120" cy="560" r="220" fill="#1554a3" opacity="0.35"/>
+  <text x="90" y="210" fill="#18b67a" font-family="Arial, sans-serif" font-size="38" font-weight="700">Frota em Dia</text>
+  <text x="90" y="315" fill="#ffffff" font-family="Arial, sans-serif" font-size="72" font-weight="800">Controle a manutenção</text>
+  <text x="90" y="400" fill="#ffffff" font-family="Arial, sans-serif" font-size="72" font-weight="800">da sua pequena frota</text>
+  <text x="90" y="480" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="32">Sem planilhas. Com alertas. Pelo celular.</text>
+</svg>

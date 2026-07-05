@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frota em Dia | Controle de manutenção para pequenas frotas</title>
+  <meta name="description" content="Controle a manutenção da sua pequena frota pelo celular. Receba alertas de revisões, troca de óleo, pneus, freios e acompanhe o histórico dos veículos." />
+  <meta name="keywords" content="controle de frota, manutenção de frota, pequenas frotas, manutenção preventiva, app frota, veículos, transportadora" />
+  <meta name="author" content="Frota em Dia" />
+  <meta property="og:title" content="Frota em Dia | Controle de manutenção para pequenas frotas" />
+  <meta property="og:description" content="Saia das planilhas. Controle manutenções, alertas e histórico dos veículos em um app simples para pequenas frotas." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-image.svg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="logo" href="#top" aria-label="Frota em Dia">
+        <span class="logo-icon">✓</span>
+        <span>Frota em Dia</span>
+      </a>
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#publico">Para quem é</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-small btn-outline" href="#contato">Quero testar</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Manutenção preventiva para pequenas frotas</span>
+          <h1>Controle a manutenção da sua frota sem planilhas e sem complicação.</h1>
+          <p class="hero-text">Organize revisões, troca de óleo, pneus, freios e outros serviços em um app simples. Receba alertas antes da manutenção vencer e evite prejuízo com veículo parado.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contato">Entrar na lista de espera</a>
+            <a class="btn btn-secondary" id="whatsappHero" href="https://wa.me/5561996646496?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20o%20Frota%20em%20Dia" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          </div>
+          <div class="trust-row" aria-label="Principais benefícios">
+            <span>✓ Alertas por data e km</span>
+            <span>✓ Histórico por veículo</span>
+            <span>✓ Fotos de notas</span>
+          </div>
+        </div>
+
+        <div class="phone-wrap" aria-label="Prévia do aplicativo Frota em Dia">
+          <div class="phone">
+            <div class="phone-top"></div>
+            <div class="app-screen">
+              <div class="app-header">
+                <div>
+                  <span class="muted">Resumo da frota</span>
+                  <strong>12 veículos ativos</strong>
+                </div>
+                <span class="status-dot"></span>
+              </div>
+              <div class="metric-grid">
+                <div class="metric-card danger">
+                  <span>Vencidas</span>
+                  <strong>3</strong>
+                </div>
+                <div class="metric-card warning">
+                  <span>Próximas</span>
+                  <strong>5</strong>
+                </div>
+              </div>
+              <div class="app-list">
+                <h3>Próximas manutenções</h3>
+                <div class="app-item">
+                  <span class="plate">VAN-03</span>
+                  <div>
+                    <strong>Troca de óleo</strong>
+                    <p>Vence em 850 km</p>
+                  </div>
+                </div>
+                <div class="app-item">
+                  <span class="plate">MOT-07</span>
+                  <div>
+                    <strong>Pneus</strong>
+                    <p>Vencido há 4 dias</p>
+                  </div>
+                </div>
+                <div class="app-item">
+                  <span class="plate">CAM-02</span>
+                  <div>
+                    <strong>Freios</strong>
+                    <p>Vence em 7 dias</p>
+                  </div>
+                </div>
+              </div>
+              <button class="app-button">Registrar manutenção</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="problem section-soft">
+      <div class="container two-col">
+        <div>
+          <span class="eyebrow">O problema</span>
+          <h2>Sua frota ainda depende de planilha, papel ou WhatsApp?</h2>
+        </div>
+        <div>
+          <p>Em pequenas empresas, a manutenção dos veículos muitas vezes fica espalhada entre mensagens, notas fiscais, lembretes manuais e a memória de alguém da equipe.</p>
+          <p>Quando uma revisão é esquecida, o prejuízo aparece rápido: veículo parado, entrega atrasada, custo emergencial e perda de produtividade.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="recursos" class="features section">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">Recursos principais</span>
+          <h2>Tudo que você precisa para manter a frota em dia</h2>
+          <p>Um app simples para registrar, acompanhar e receber alertas das manutenções mais importantes.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-icon">🚚</div>
+            <h3>Cadastro de veículos</h3>
+            <p>Controle carros, motos, vans, caminhões e utilitários da sua empresa em um só lugar.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🛠️</div>
+            <h3>Plano de manutenção</h3>
+            <p>Configure revisões por quilometragem ou por data, como óleo, filtros, pneus, freios e alinhamento.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔔</div>
+            <h3>Alertas de vencimento</h3>
+            <p>Veja quais manutenções estão vencidas, próximas do vencimento ou em dia.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📋</div>
+            <h3>Histórico completo</h3>
+            <p>Consulte o que foi feito em cada veículo, com data, km, valor, oficina e observações.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📷</div>
+            <h3>Fotos e comprovantes</h3>
+            <p>Anexe notas, ordens de serviço e imagens das manutenções realizadas.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">📊</div>
+            <h3>Resumo da frota</h3>
+            <p>Acompanhe veículos críticos, manutenções próximas e gastos por período.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits section-soft">
+      <div class="container benefits-grid">
+        <div class="benefit-copy">
+          <span class="eyebrow">Por que usar</span>
+          <h2>Evite prejuízo com veículo parado por manutenção esquecida.</h2>
+          <p>O Frota em Dia ajuda o responsável pela frota a tomar decisões antes do problema acontecer.</p>
+        </div>
+        <div class="benefit-list">
+          <div class="benefit-item"><span>01</span><p>Saia das planilhas e centralize as informações da frota.</p></div>
+          <div class="benefit-item"><span>02</span><p>Receba alertas por data e quilometragem.</p></div>
+          <div class="benefit-item"><span>03</span><p>Acompanhe o histórico de manutenção de cada veículo.</p></div>
+          <div class="benefit-item"><span>04</span><p>Identifique veículos que exigem mais atenção e geram mais custo.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="publico" class="audience section">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">Para quem é</span>
+          <h2>Feito para empresas com 3 a 30 veículos</h2>
+          <p>Ideal para negócios que dependem de veículos todos os dias e precisam de controle simples.</p>
+        </div>
+        <div class="audience-grid">
+          <span>Pequenas transportadoras</span>
+          <span>Distribuidoras locais</span>
+          <span>Empresas de entrega</span>
+          <span>Lojas com frota própria</span>
+          <span>Vans escolares</span>
+          <span>Assistência técnica</span>
+          <span>Frotas de motos</span>
+          <span>Prestadores de serviço</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="planos" class="pricing section-soft">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">Planos previstos</span>
+          <h2>Planos simples para pequenas frotas</h2>
+          <p>Durante o lançamento, empresas selecionadas poderão testar gratuitamente a primeira versão.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Frota Start</h3>
+            <p>Para empresas começando o controle da frota.</p>
+            <strong>Até 5 veículos</strong>
+            <a class="btn btn-outline full" href="#contato">Quero testar</a>
+          </article>
+          <article class="price-card featured">
+            <div class="badge">Mais procurado</div>
+            <h3>Frota 10</h3>
+            <p>Para pequenas empresas com operação diária.</p>
+            <strong>Até 10 veículos</strong>
+            <a class="btn btn-primary full" href="#contato">Entrar na lista</a>
+          </article>
+          <article class="price-card">
+            <h3>Frota 20</h3>
+            <p>Para operações com mais veículos e maior controle.</p>
+            <strong>Até 20 veículos</strong>
+            <a class="btn btn-outline full" href="#contato">Falar sobre o plano</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="lead section">
+      <div class="container lead-grid">
+        <div>
+          <span class="eyebrow">Pré-lançamento</span>
+          <h2>Quer testar o Frota em Dia na sua empresa?</h2>
+          <p>Estamos selecionando pequenas empresas para testar a primeira versão. Preencha os dados e entraremos em contato.</p>
+        </div>
+        <form class="lead-form" id="leadForm">
+          <label>
+            Nome
+            <input type="text" name="nome" placeholder="Seu nome" required />
+          </label>
+          <label>
+            Empresa
+            <input type="text" name="empresa" placeholder="Nome da empresa" required />
+          </label>
+          <label>
+            WhatsApp
+            <input type="tel" name="whatsapp" placeholder="(00) 00000-0000" required />
+          </label>
+          <label>
+            Quantidade de veículos
+            <select name="veiculos" required>
+              <option value="">Selecione</option>
+              <option value="1 a 5 veículos">1 a 5 veículos</option>
+              <option value="6 a 10 veículos">6 a 10 veículos</option>
+              <option value="11 a 20 veículos">11 a 20 veículos</option>
+              <option value="21 a 30 veículos">21 a 30 veículos</option>
+              <option value="Mais de 30 veículos">Mais de 30 veículos</option>
+            </select>
+          </label>
+          <label>
+            Como controla manutenção hoje?
+            <textarea name="dificuldade" rows="4" placeholder="Planilha, caderno, WhatsApp, sistema, memória..."></textarea>
+          </label>
+          <button class="btn btn-primary full" type="submit">Enviar interesse pelo WhatsApp</button>          
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="faq section-soft">
+      <div class="container">
+        <div class="section-title">
+          <span class="eyebrow">Dúvidas comuns</span>
+          <h2>Perguntas frequentes</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Preciso instalar algo no computador?</summary>
+            <p>Não. A primeira versão será focada no uso pelo celular, facilitando o registro das informações no dia a dia.</p>
+          </details>
+          <details>
+            <summary>Serve para carro, moto, van e caminhão?</summary>
+            <p>Sim. O controle pode ser usado para diferentes tipos de veículos.</p>
+          </details>
+          <details>
+            <summary>O sistema avisa quando a manutenção estiver vencendo?</summary>
+            <p>Sim. O app mostrará alertas por data e por quilometragem.</p>
+          </details>
+          <details>
+            <summary>Consigo anexar fotos de notas e comprovantes?</summary>
+            <p>Sim. A proposta é permitir anexos nos registros de manutenção.</p>
+          </details>
+          <details>
+            <summary>Vai ter painel web?</summary>
+            <p>A primeira versão será mobile. Futuramente, o painel web poderá trazer relatórios, gráficos e exportações.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <strong>Frota em Dia</strong>
+        <p>Sua frota em dia, sem planilhas.</p>
+      </div>
+      <a class="whatsapp-float" id="whatsappFooter" href="https://wa.me/5561996646496?text=Ol%C3%A1%2C%20quero%20testar%20o%20Frota%20em%20Dia" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
